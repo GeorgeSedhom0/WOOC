@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Gradient definitions -->
+  <defs>
+    <linearGradient id="faviconBlueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066cc" />
+      <stop offset="100%" stop-color="#004080" />
+    </linearGradient>
+    <linearGradient id="faviconGreenGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00aa66" />
+      <stop offset="100%" stop-color="#006644" />
+    </linearGradient>
+    <linearGradient id="faviconBlueGreenGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066cc" />
+      <stop offset="50%" stop-color="#00aa66" />
+      <stop offset="100%" stop-color="#004080" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Centered logo group -->
+  <g transform="translate(16, 16)">
+    <!-- Main hexagon -->
+    <polygon points="0,10 8.7,5 8.7,-5 0,-10 -8.7,-5 -8.7,5" fill="url(#faviconBlueGradient)" opacity="0.9" />
+    
+    <!-- Offset hexagons -->
+    <polygon points="4.3,12 13,7 13,-3 4.3,-8 -4.3,-3 -4.3,7" fill="url(#faviconGreenGradient)" opacity="0.8" />
+    <polygon points="-4.3,12 4.3,7 4.3,-3 -4.3,-8 -13,-3 -13,7" fill="url(#faviconBlueGreenGradient)" opacity="0.7" />
+    
+    <!-- Additional smaller hexagons for more visual interest -->
+    <polygon points="0,5 4.3,2.5 4.3,-2.5 0,-5 -4.3,-2.5 -4.3,2.5" fill="url(#faviconBlueGradient)" opacity="0.5" />
+    <polygon points="2.2,6 6.5,3.5 6.5,-1.5 2.2,-4 -2.2,-1.5 -2.2,3.5" fill="url(#faviconGreenGradient)" opacity="0.4" />
+    <polygon points="-2.2,6 2.2,3.5 2.2,-1.5 -2.2,-4 -6.5,-1.5 -6.5,3.5" fill="url(#faviconBlueGreenGradient)" opacity="0.3" />
+  </g>
+</svg>
